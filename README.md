@@ -52,7 +52,8 @@ To simulate solar powered DC/DC boost converter using MATLAB Simulation for the 
 Closed-loop proportional-integral (PI) control is a widely used technique for regulating the output voltage in a DC-DC boost converter. It helps maintain a stable and accurate output voltage despite variations in input voltage, load current, and other operating conditions. Here's a step-by-step explanation of how closed-loop PI control works in a boost converter:  
 
 ## Circuit Diagram:
-<img width="1908" height="983" alt="image" src="https://github.com/user-attachments/assets/3e9c547c-ba52-4e8e-abc1-4141254e281a" />
+<img width="1916" height="976" alt="image" src="https://github.com/user-attachments/assets/7f8deb97-c12f-4ea0-89a8-f66811b008d4" />
+
 
 ### Components of the Control System:
 
@@ -111,7 +112,8 @@ By using a closed-loop PI control system, a boost converter can provide accurate
 
 ---
 ## Output Waveform 
- <img width="1915" height="886" alt="image" src="https://github.com/user-attachments/assets/c7a32263-04d2-4a18-9210-815a843816c9" />
+<img width="1918" height="967" alt="image" src="https://github.com/user-attachments/assets/e06bc7dc-7871-4f5f-b16b-d9f5a2fc70b8" />
+
 
 ## Result:
 
